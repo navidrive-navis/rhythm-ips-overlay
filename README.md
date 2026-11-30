@@ -1,4 +1,4 @@
-# Rhythm IPS Overlay v1.0.1
+# Rhythm IPS Overlay v1.0.2
 
 ## 한국어
 
@@ -6,7 +6,7 @@
 
 ### 다운로드 및 실행
 
-1. GitHub Releases에서 `RhythmIPS-v1.0.1-source.zip`을 다운로드하고 압축을 풉니다.
+1. GitHub Releases에서 `RhythmIPS-v1.0.2-source.zip`을 다운로드하고 압축을 풉니다.
 2. Tcl/Tk가 포함된 Windows용 Python 3를 설치합니다.
 3. `rhythm_ips_overlay.pyw`를 더블클릭해 실행합니다. 실행되지 않으면 해당 폴더에서 `py -3 rhythm_ips_overlay.pyw`를 실행하세요.
 
